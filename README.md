@@ -19,15 +19,15 @@ The assistant can prepare values you can paste and show how to check them.
 ### Codex plugin
 
 In Codex, open **Plugins**, add `unicheck-ai-dev/manage-skills` as a marketplace, and install
-`skills` from the `unicheck` marketplace. The equivalent terminal commands are:
+`unicheck-skills` from the `unicheck` marketplace. The equivalent terminal commands are:
 
 ```sh
 codex plugin marketplace add unicheck-ai-dev/manage-skills
-codex plugin add skills@unicheck
+codex plugin add unicheck-skills@unicheck
 ```
 
-In a new session, select a bundled skill or type `$skills:manage-soft-skills` or
-`$skills:author-library-scenario`.
+In a new session, select a bundled skill or type `$unicheck-skills:manage-soft-skills` or
+`$unicheck-skills:author-library-scenario`.
 
 ### Claude Code plugin
 
@@ -35,11 +35,11 @@ Run these commands inside Claude Code:
 
 ```text
 /plugin marketplace add https://github.com/unicheck-ai-dev/manage-skills.git
-/plugin install skills@unicheck
+/plugin install unicheck-skills@unicheck
 ```
 
-In a new session, run `/skills:manage-soft-skills` or
-`/skills:author-library-scenario`.
+In a new session, run `/unicheck-skills:manage-soft-skills` or
+`/unicheck-skills:author-library-scenario`.
 
 ### Standalone skill
 
