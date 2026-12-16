@@ -1,5 +1,5 @@
 {
-  "name": "manage-soft-skills",
+  "name": "skills",
   "description": "Prepare and review Unicheck Soft Skills content in Django Admin.",
   "version": "0.2.0",
   "author": {

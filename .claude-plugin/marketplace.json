@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "manage-soft-skills",
+      "name": "skills",
       "source": "./"
     }
   ],
