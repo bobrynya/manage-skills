@@ -1,0 +1,13 @@
+{
+  "name": "unicheck-manage-skills",
+  "owner": {
+    "name": "Unicheck"
+  },
+  "plugins": [
+    {
+      "name": "manage-soft-skills",
+      "source": "./"
+    }
+  ],
+  "description": "Agent skills for managers working with Unicheck products."
+}

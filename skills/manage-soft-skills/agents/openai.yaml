@@ -1,0 +1,4 @@
+interface:
+  display_name: "Редактор Soft Skills"
+  short_description: "Готовь и проверяй правки в админке Unicheck"
+  default_prompt: "Используй $manage-soft-skills, чтобы подготовить правку в Soft Skills и проверить её без публикации."
