@@ -9,7 +9,11 @@ Use the manager's language for discussion and prepare both RU and EN versions. A
 
 ## Find the example and its skeleton
 
-1. Confirm the target installation, candidate levels, and the behavior the scenario should elicit. Open **Django Admin → Soft Skills** with the manager's signed-in browser and follow the admin links. If browser or admin access is unavailable, ask for the relevant anonymized form values and return paste-ready fields and verification steps. Use fictional cases and keep interview access links in the browser.
+Use the scenario list for the target in the task, admin link or conversation. Open [stage](https://stage-admin.unicheck.ai/soft-skills/scenario/), [Unicheck production](https://admin.unicheck.ai/soft-skills/scenario/) or [SkillScreen production](https://admin.skillscreen.ru/soft-skills/scenario/) in the connected browser. Ask which brand if production is ambiguous.
+
+If sign-in is required, let the manager sign in privately in that browser, then resume on the selected host. Never request credentials, codes or session data in chat. Without browser or admin access, use only the necessary anonymized inputs to prepare paste-ready fields and verification steps.
+
+1. Establish the candidate levels and the behavior the scenario should elicit. Ask only for missing details. Use fictional cases and keep interview access links in the browser.
 2. In **Сценарии** and **Каркасы сценариев**, read the published example, the latest shared draft, and nearby examples at the target levels. Check the skeleton's **Механика**, **Навыки**, and **Осложнения**, and each skill's behavior signals and pressure flag in **Навыки**. Reuse a suitable skeleton. For a materially different situation or skill combination, use **Создать каркас** and set the same two or three skills and at least three corresponding complications in RU and EN. Prepare its first example alongside it.
 3. Edit the existing card for a revision. For a new example, open the relevant skeleton version and use **Создать сценарий по этой версии каркаса**, or open a similar scenario and save a copy under a distinct key. For a copy, fill **Новый ключ сценария** with a unique key such as `handoff-middle`. A new scenario form can derive the key from the English title. Leave existing keys intact.
 
