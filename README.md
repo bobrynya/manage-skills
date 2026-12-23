@@ -5,7 +5,38 @@ helps prepare and review skills, scenario skeletons, scenarios, and prompts in S
 [Author Library Scenario](skills/author-library-scenario/SKILL.md) guides bilingual scenario authoring, preview,
 and private test interviews in Django Admin.
 
+## Optional operator API access
+
+Manage Soft Skills can read library versions, preview changes and save requested drafts without a browser.
+Use your own employee account. Each command selects one installation and signs out after its request.
+
+| Target | Cabinet |
+| --- | --- |
+| `stage` | https://stg.unicheck.ai |
+| `unicheck-prod` | https://app.unicheck.ai |
+| `skillscreen-prod` | https://app.skillscreen.ru |
+
+Install [uv](https://docs.astral.sh/uv/) on the computer running the agent. Ask the assistant for the
+setup command with the installed script's absolute path. Run it yourself in a private terminal under
+the same OS account as the agent. From a checkout of this repository, run the following for stage.
+
+```sh
+uv run --script skills/manage-soft-skills/scripts/operator_api.py stage setup
+uv run --script skills/manage-soft-skills/scripts/operator_api.py stage get state
+```
+
+The first command prompts for your login and password with input hidden. The second should return
+the publication sequence and active release ID. Replace `stage` in both commands to configure another
+target. Repeat `setup` to replace that target's entry or use `forget` to delete it.
+
+Credentials are stored separately per cabinet in macOS Keychain, Windows Credential Manager or
+Linux Secret Service. Only enable this on a trusted device where the agent may use that account.
+Never paste credentials, session cookies or tokens into chat. If interactive sign-in is required or
+the system store is unavailable, use browser access.
+
 ## Browser access
+
+Use Django Admin for interviews, paid agent runs and publication. Browser access also works without API setup.
 
 To work directly in Django Admin, the assistant needs browser access to your signed-in Soft Skills
 session. We recommend [OpenCode Browse](https://opencode.ai/product/browse). Install its browser
