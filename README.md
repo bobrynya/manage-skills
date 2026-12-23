@@ -5,45 +5,21 @@ helps prepare and review skills, scenario skeletons, scenarios, and prompts in S
 [Author Library Scenario](skills/author-library-scenario/SKILL.md) guides bilingual scenario authoring, preview,
 and private test interviews in Django Admin.
 
-## Optional operator API access
+## Start with a task
 
-Manage Soft Skills can read library versions, preview changes and save requested drafts without a browser.
-Use your own employee account. Each command selects one installation and signs out after its request.
+[Install the skills](#install), then tell the assistant what you need in your own words. Here is one example.
 
-| Target | Cabinet |
-| --- | --- |
-| `stage` | https://stg.unicheck.ai |
-| `unicheck-prod` | https://app.unicheck.ai |
-| `skillscreen-prod` | https://app.skillscreen.ru |
+> На stage найди сценарий про поставщика в Soft Skills. Покажи, что видит студент и что он
+> может выяснить у коллеги. Предложи два варианта первой реплики. Ничего не сохраняй.
 
-Install [uv](https://docs.astral.sh/uv/) on the computer running the agent. Ask the assistant for the
-setup command with the installed script's absolute path. Run it yourself in a private terminal under
-the same OS account as the agent. From a checkout of this repository, run the following for stage.
+With a browser tool, the assistant opens the right admin page and uses your existing session.
+If prompted, sign in yourself in the browser the assistant opened. Keep passwords, one-time codes,
+cookies and interview links out of chat. No terminal commands or separate API setup are needed after
+installation for this workflow.
 
-```sh
-uv run --script skills/manage-soft-skills/scripts/operator_api.py stage setup
-uv run --script skills/manage-soft-skills/scripts/operator_api.py stage get state
-```
-
-The first command prompts for your login and password with input hidden. The second should return
-the publication sequence and active release ID. Replace `stage` in both commands to configure another
-target. Repeat `setup` to replace that target's entry or use `forget` to delete it.
-
-Credentials are stored separately per cabinet in macOS Keychain, Windows Credential Manager or
-Linux Secret Service. Only enable this on a trusted device where the agent may use that account.
-Never paste credentials, session cookies or tokens into chat. If interactive sign-in is required or
-the system store is unavailable, use browser access.
-
-## Browser access
-
-Use Django Admin for interviews, paid agent runs and publication. Browser access also works without API setup.
-
-To work directly in Django Admin, the assistant needs browser access to your signed-in Soft Skills
-session. We recommend [OpenCode Browse](https://opencode.ai/product/browse). Install its browser
-extension and follow the setup instructions to connect Browse to your agent.
-
-If the assistant cannot open the admin, share only the anonymized fields relevant to the edit.
-The assistant can prepare values you can paste and show how to check them.
+If the assistant cannot control a browser, it can still prepare a proposal from anonymized fields.
+Manage Soft Skills can also use an [optional operator API connection](skills/manage-soft-skills/references/operator-api.md).
+Saving a shared draft and starting paid tests require your approval. A publisher confirms publication in Django Admin.
 
 ## Install
 
@@ -57,7 +33,7 @@ codex plugin marketplace add unicheck-ai-dev/manage-skills
 codex plugin add unicheck-skills@unicheck
 ```
 
-In a new session, select a bundled skill or type `$unicheck-skills:manage-soft-skills` or
+In a new session, describe the task. To select a skill explicitly, type `$unicheck-skills:manage-soft-skills` or
 `$unicheck-skills:author-library-scenario`.
 
 ### Claude Code plugin
@@ -69,7 +45,7 @@ Run these commands inside Claude Code:
 /plugin install unicheck-skills@unicheck
 ```
 
-In a new session, run `/unicheck-skills:manage-soft-skills` or
+In a new session, describe the task. To select a skill explicitly, run `/unicheck-skills:manage-soft-skills` or
 `/unicheck-skills:author-library-scenario`.
 
 ### Standalone skill
@@ -83,15 +59,5 @@ npx skills add unicheck-ai-dev/manage-skills --skill manage-soft-skills author-l
 Keep the agents you use after `--agent`, or omit that flag to choose from the supported agents.
 Omit `--global` to install in the current project only.
 
-For a standalone installation, use `$manage-soft-skills` or `$author-library-scenario` in Codex,
+To select a standalone skill explicitly, use `$manage-soft-skills` or `$author-library-scenario` in Codex,
 or `/manage-soft-skills` or `/author-library-scenario` in Claude Code.
-
-## Use
-
-Ask the assistant to prepare two prompts for testing whether an interview character gives away the
-solution, without saving or publishing any changes.
-
-For a new library example, ask the assistant to prepare a bilingual scenario for a chosen skeleton and
-candidate level, then preview both languages in the admin.
-
-A manager with publishing permission confirms and publishes the selected changes.
