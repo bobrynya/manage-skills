@@ -1,7 +1,7 @@
 {
   "name": "unicheck-skills",
-  "description": "Prepare and review Unicheck Soft Skills content in Django Admin.",
-  "version": "0.2.1",
+  "description": "Prepare and review Unicheck Soft Skills content via the operator API and Django Admin.",
+  "version": "0.3.0",
   "author": {
     "name": "Unicheck"
   }
